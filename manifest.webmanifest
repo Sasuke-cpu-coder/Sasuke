@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "BoardTrack 2027",
+  "short_name": "BoardTrack",
+  "description": "CBSE Class 10 revision and sample paper tracker",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0d1421",
+  "theme_color": "#101827",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
